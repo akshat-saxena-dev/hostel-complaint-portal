@@ -1,0 +1,261 @@
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at top left, #1f2937 0%, transparent 35%),
+        radial-gradient(circle at bottom right, #0f172a 0%, transparent 35%),
+        #0b1120;
+
+    color: #f8fafc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.welcome-container {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+/* ===== HEADING ===== */
+.welcome-container h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+    line-height: 1.1;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #60a5fa,
+        #38bdf8
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== SUBTITLE ===== */
+.hero-subtitle {
+    max-width: 800px;
+    margin: 0 auto 60px;
+
+    font-size: 1.15rem;
+    line-height: 1.8;
+
+    color: #94a3b8;
+}
+
+/* ===== FEATURES GRID ===== */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    margin-bottom: 60px;
+}
+
+/* ===== FEATURE CARD ===== */
+.feature-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 35px 25px;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(96, 165, 250, 0.5);
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.35),
+        0 0 20px rgba(96, 165, 250, 0.15);
+}
+
+/* ===== ICON ===== */
+.icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* ===== CARD TITLE ===== */
+.feature-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    color: #f8fafc;
+}
+
+/* ===== CARD TEXT ===== */
+.feature-card p {
+    color: #94a3b8;
+    line-height: 1.7;
+}
+
+/* ===== BUTTON WRAPPER ===== */
+.action-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Remove default link style */
+.action-wrapper a {
+    text-decoration: none;
+}
+
+/* ===== BUTTON BASE ===== */
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    padding: 15px 30px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+/* ===== PRIMARY BUTTON ===== */
+.btn-primary {
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+    color: white;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.5);
+}
+
+/* ===== SECONDARY BUTTON ===== */
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.btn-secondary:hover {
+    background: rgba(255,255,255,0.08);
+    transform: translateY(-3px);
+}
+
+/* ===================================================
+   RESPONSIVE MEDIA QUERIES (Mobile & Tablet Friendly)
+   =================================================== */
+
+/* Large Tablets / Small Desktops */
+@media (max-width: 1024px) {
+    .welcome-container h1 {
+        font-size: 3.2rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns works better here */
+        gap: 20px;
+    }
+}
+
+/* Tablets & Landscape Mobile Devices */
+@media (max-width: 768px) {
+    body {
+        padding: 30px 20px;
+    }
+
+    .welcome-container h1 {
+        font-size: 2.5rem;
+        letter-spacing: -1px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.05rem;
+        margin-bottom: 40px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr; /* Switch to single column stack */
+        max-width: 550px;
+        margin: 0 auto 40px;
+    }
+
+    .action-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        max-width: 320px; /* Limits size so buttons aren't massive on tablet views */
+        text-align: center;
+    }
+}
+
+/* Standard & Small Mobile Devices (e.g., iPhone, Pixel) */
+@media (max-width: 480px) {
+    body {
+        padding: 20px 16px;
+    }
+
+    .welcome-container h1 {
+        font-size: 2rem;
+        letter-spacing: 0; /* Clear up compression overlaps */
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .feature-card {
+        padding: 25px 20px;
+    }
+
+    .icon {
+        font-size: 2.5rem;
+        margin-bottom: 12px;
+    }
+}
+
+/* Ultra-Small Mobile Devices (e.g., Galaxy Fold, older compact screens) */
+@media (max-width: 340px) {
+    .welcome-container h1 {
+        font-size: 1.75rem;
+    }
+
+    .feature-card {
+        padding: 20px 15px;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        font-size: 0.9rem;
+        padding: 12px 20px;
+    }
+}

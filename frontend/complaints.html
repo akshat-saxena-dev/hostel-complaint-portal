@@ -1,0 +1,144 @@
+<!-- <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="styles/complaints.css">
+  </head>
+<body>
+
+  <div class="main">
+    
+    <div class="header">
+      <h2 id="welcome"></h2>
+
+      <button id="logoutBtn">
+        Logout
+      </button>
+    </div>
+  
+    <form id="complaintForm">
+
+        <input type="text" id="title" placeholder="Title" />
+
+        <textarea id="description"></textarea>
+
+        <input type="text" id="room" placeholder="Room" />
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+
+    <div id="complaints"></div>
+
+  </div>
+  
+    <script src="complaints.js"></script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hostel Complaint Portal</title>
+
+    <link rel="stylesheet" href="styles/complaints.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="header-left">
+                <h1 id="welcome"></h1>
+            </div>
+
+            <div class="header-right">
+                <button id="logoutBtn">
+                    Logout
+                </button>
+            </div>
+
+        </header>
+
+        <!-- COMPLAINT FORM SECTION -->
+        <section class="complaint-form-section">
+
+            <h2>Create Complaint</h2>
+
+            <form id="complaintForm">
+
+                <div class="form-group">
+                    <label for="title">Title</label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Enter complaint title"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="description">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Describe the issue"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="room">
+                        Room Number
+                    </label>
+
+                    <input
+                        type="text"
+                        id="room"
+                        placeholder="Room Number"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Submit Complaint
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- COMPLAINT LIST SECTION -->
+        <section class="complaints-section">
+
+            <h2>Complaints</h2>
+
+            <div id="complaints"></div>
+
+        </section>
+
+    </div>
+
+    <script src="complaints.js"></script>
+
+</body>
+</html>

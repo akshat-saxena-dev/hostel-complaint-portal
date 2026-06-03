@@ -1,0 +1,349 @@
+/* body {
+    background-color: #222831;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logoutBtn {
+    background-color: #DFD0B8;
+    font-weight: bold;
+    font-size: 20px;
+    border: 1px solid black;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 15px;
+}
+
+#logoutBtn:hover {
+    background-color: #e2c597;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    border: none;
+    font-size: 18px;
+    margin-top: 5px;
+    height: 35px;
+}
+
+textarea {
+    border: none;
+    font-size: 18px;
+    margin-top: 5px;
+    max-height: 200px;
+    resize: none;
+}
+
+label {
+    margin-top: 5px;
+}
+
+#submitBtn {
+    background-color: #948979;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin-top: 10px;
+    padding: 6px 20px 6px 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#submitBtn:hover {
+    background-color: #c0b3a1;
+}
+
+.deleteBtn {
+    height: 35px;
+    width: 80px;
+    font-size: 18px;
+    border-radius: 25px;
+    background-color: #5fce5f;
+}
+
+.deleteBtn:hover {
+    background-color: #7bc27b;
+}
+
+
+.resolveBtn {
+    height: 35px;
+    width: 80px;
+    font-size: 18px;
+    border-radius: 25px;
+    background-color: #5fce5f;
+}
+
+.resolveBtn:hover {
+    background-color: #7bc27b;
+}
+
+
+#complaints {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-top: 20px;
+} */
+
+
+
+
+
+
+/* Import clean, modern professional typography */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    background-color: #0b0f19; /* Matching deep dark background */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 2rem 1.5rem;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   HEADER SECTION
+   ========================================================================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+#welcome {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+#logoutBtn {
+    background-color: transparent;
+    color: #ef4444; /* Clean professional red for destructive actions */
+    font-weight: 600;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#logoutBtn:hover {
+    background-color: rgba(239, 68, 68, 0.1);
+    border-color: #ef4444;
+}
+
+/* ==========================================================================
+   FORM SECTION (CREATE COMPLAINT)
+   ========================================================================== */
+.complaint-form-section {
+    background-color: #161b26; /* Elevated card background */
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.complaint-form-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.3px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.25rem;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #94a3b8; /* Secondary text color */
+    margin-bottom: 0.5rem;
+}
+
+input, textarea {
+    background-color: #1f2635;
+    border: 1px solid #2d3748;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    border-radius: 8px;
+    padding: 12px 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+input {
+    height: 44px;
+}
+
+textarea {
+    min-height: 120px;
+    max-height: 250px;
+    resize: vertical; /* Professional users can pull down to expand */
+}
+
+input:focus, textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+input::placeholder, textarea::placeholder {
+    color: #64748b;
+}
+
+#submitBtn {
+    background-color: #2563eb; /* Primary action color matching app ecosystem */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#submitBtn:hover {
+    background-color: #1d4ed8;
+}
+
+#submitBtn:active {
+    transform: scale(0.98);
+}
+
+/* ==========================================================================
+   COMPLAINTS LIST GRID SECTION
+   ========================================================================== */
+.complaints-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.3px;
+}
+
+#complaints {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Clean responsive column wrapping instead of static 4-columns */
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+/* Styled specifically for dynamic individual cards created by your complaints.js */
+.complaint-card {
+    background-color: #161b26;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.complaint-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+    color: #ffffff;
+}
+
+.complaint-card p {
+    font-size: 14px;
+    color: #94a3b8;
+    margin: 0 0 1rem 0;
+    line-height: 1.5;
+}
+
+.complaint-card .room-badge {
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #1f2635;
+    color: #3b82f6;
+    padding: 4px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 1rem;
+    width: fit-content;
+}
+
+/* Action containers inside individual items */
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+
+/* Base button layouts inside complaints list cards */
+.deleteBtn, .resolveBtn {
+    flex: 1;
+    height: 36px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Delete / Action buttons style mapping */
+.deleteBtn {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+.deleteBtn:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.resolveBtn {
+    background-color: rgba(16, 185, 129, 0.1); /* Elegant subtle green */
+    color: #10b981;
+}
+
+.resolveBtn:hover {
+    background-color: #10b981;
+    color: #ffffff;
+}

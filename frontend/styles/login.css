@@ -1,0 +1,122 @@
+/* Import a clean, modern professional font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    background-color: #0b0f19; /* Sleek, deep dark-blue/grey background */
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Perfectly centers your login container on the screen */
+}
+
+.main {
+    text-align: center;
+    background-color: #161b26; /* Slightly lighter card background for contrast */
+    border: 1px solid rgba(255, 255, 255, 0.08); /* Subtle, elegant border instead of harsh white */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); /* Smooth, realistic ambient drop shadow */
+    border-radius: 16px; /* Modern, standard softened corners */
+    color: #ffffff;
+    width: 100%;
+    max-width: 400px; /* Prevents the card from stretching awkwardly wide */
+    padding: 2.5rem 2rem; /* Clean breathing room inside the card */
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+}
+
+/* Base input styles */
+input {
+    width: 100%; /* Spans full functional width of its container padding */
+    max-width: 320px;
+    font-size: 15px;
+    font-family: inherit;
+    border-radius: 8px; /* Clean modern rounding */
+    padding: 12px 16px;
+    background-color: #1f2635; /* Dark matching input backgrounds */
+    border: 1px solid #2d3748;
+    color: #ffffff;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s ease; /* Smooth glow transition when clicked */
+}
+
+/* Interactive focus state when a user clicks into the text fields */
+input:focus {
+    border-color: #3b82f6; /* Modern crisp blue focus border */
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25); /* Subtle professional outer glow */
+}
+
+/* Styling the placeholder text colors */
+input::placeholder {
+    color: #64748b;
+}
+
+/* Primary Login Button */
+#login {
+    border: none;
+    width: 100%;
+    max-width: 320px;
+    font-size: 16px;
+    font-family: inherit;
+    padding: 12px 0;
+    border-radius: 8px;
+    font-weight: 600;
+    background-color: #2563eb; /* Energetic premium blue CTA */
+    color: #ffffff;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: 0.5rem;
+}
+
+#login:hover {
+    cursor: pointer;
+    background-color: #1d4ed8; /* Deeper blue on hover */
+}
+
+#login:active {
+    transform: scale(0.98); /* Satisfying subtle click-down effect */
+}
+
+/* Informational Text & Navigation Links */
+p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #94a3b8; /* Muted text color to build clear visual hierarchy */
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+}
+
+p a {
+    text-decoration: none;
+    color: #3b82f6; /* Bright interactive blue for links */
+    font-weight: 500;
+    transition: color 0.1s ease;
+}
+
+p a:hover {
+    color: #60a5fa; /* Soft highlight shift on link hover */
+    text-decoration: underline;
+}
+
+/* Custom adjustments for the unique bottom 'Back to Home' links */
+p a[href="index.html"] {
+    color: #64748b; /* Low key neutral tone for structural back buttons */
+    font-size: 13px;
+}
+
+p a[href="index.html"]:hover {
+    color: #94a3b8;
+    text-decoration: none;
+}
+
+#message {
+    font-size: 14px;
+    margin-top: 10px;
+}

@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "username": "StudentA",
+        "password": "studenta",
+        "role": "student"
+    },
+    {
+        "id": 2,
+        "username": "StudentB",
+        "password": "studentb",
+        "role": "student"
+    },
+    {
+        "id": 999,
+        "username": "warden",
+        "password": "admin123",
+        "role": "warden"
+    },
+    {
+        "id": 1000,
+        "username": "Akshat",
+        "password": "akshat",
+        "role": "student"
+    },
+    {
+        "id": 1001,
+        "username": "Akshat ",
+        "password": "akshat",
+        "role": "student"
+    },
+    {
+        "id": 1002,
+        "username": "Naveen",
+        "password": "naveen",
+        "role": "student"
+    },
+    {
+        "id": 1003,
+        "username": "Anant",
+        "password": "anant",
+        "role": "student"
+    }
+]

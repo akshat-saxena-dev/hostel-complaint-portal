@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "title": "complaint ",
+        "description": "c1",
+        "room": "g-01",
+        "student": "akshat",
+        "resolved": false
+    }
+]
