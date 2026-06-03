@@ -100,6 +100,23 @@ uvicorn main:app --reload
 
 6. Open the frontend pages in your browser.
 
+
+### Create Sample Warden Account
+
+To create a sample warden account, run:
+
+```bash
+python add_warden.py
+```
+
+You can then log in using:
+
+Username: `warden`
+
+Password: `admin123`
+
+
+
 ## Future Improvements
 
 * Deploy application online
